@@ -1,0 +1,38 @@
+/* Firefox 162 - Proton-style internal pages */
+
+@-moz-document url-prefix("about:"), url-prefix("chrome:") {
+    :root {
+        --color-violet-0: #e0f9ff !important;
+        --color-violet-10: #aaf2ff !important;
+        --color-violet-20: #80ebff !important;
+        --color-violet-30: #00ddff !important;
+        --color-violet-40: #0090ed !important;
+        --color-violet-50: #0061e0 !important;
+        --color-violet-60: #0250bb !important;
+        --color-violet-70: #053e94 !important;
+        --color-violet-80: #002275 !important;
+        --color-violet-90: #000f40 !important;
+
+        --color-violet-desaturated-0: #fbfbfe !important;
+        --color-violet-desaturated-10: #f0f0f4 !important;
+        --color-violet-desaturated-20: #e0e0e6 !important;
+        --color-violet-desaturated-30: #cfcfd8 !important;
+        --color-violet-desaturated-40: #8f8f9d !important;
+        --color-violet-desaturated-50: #5b5b66 !important;
+        --color-violet-desaturated-60: #42414d !important;
+        --color-violet-desaturated-70: #2b2a33 !important;
+        --color-violet-desaturated-80: #1c1b22 !important;
+        --color-violet-desaturated-90: #15141a !important;
+
+        --color-accent-primary: light-dark(#0061e0, #00ddff) !important;
+        --color-accent-primary-hover: light-dark(#0250bb, #80ebff) !important;
+        --color-accent-primary-active: light-dark(#053e94, #aaf2ff) !important;
+        --color-accent-primary-selected: light-dark(#053e94, #aaf2ff) !important;
+
+        --border-radius-xsmall: 2px !important;
+        --border-radius-small: 4px !important;
+        --border-radius-medium: 4px !important;
+        --border-radius-large: 8px !important;
+        --border-radius-xlarge: 8px !important;
+    }
+}

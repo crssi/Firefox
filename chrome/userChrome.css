@@ -1,0 +1,166 @@
+/* ==========================================================
+   Firefox 162 - Proton-style restoration
+   Restore classic Firefox colours, controls and geometry
+   ========================================================== */
+
+/* 1. Restore Proton colour palette */
+:root:is([theme-in-app], :not([lwtheme])) {
+    --color-violet-0: #e0f9ff !important;
+    --color-violet-10: #aaf2ff !important;
+    --color-violet-20: #80ebff !important;
+    --color-violet-30: #00ddff !important;
+    --color-violet-40: #0090ed !important;
+    --color-violet-50: #0061e0 !important;
+    --color-violet-60: #0250bb !important;
+    --color-violet-70: #053e94 !important;
+    --color-violet-80: #002275 !important;
+    --color-violet-90: #000f40 !important;
+
+    --color-violet-desaturated-0: #fbfbfe !important;
+    --color-violet-desaturated-10: #f0f0f4 !important;
+    --color-violet-desaturated-20: #e0e0e6 !important;
+    --color-violet-desaturated-30: #cfcfd8 !important;
+    --color-violet-desaturated-40: #8f8f9d !important;
+    --color-violet-desaturated-50: #5b5b66 !important;
+    --color-violet-desaturated-60: #42414d !important;
+    --color-violet-desaturated-70: #2b2a33 !important;
+    --color-violet-desaturated-80: #1c1b22 !important;
+    --color-violet-desaturated-90: #15141a !important;
+}
+
+/* 2. Restore classic blue/cyan accent */
+:root:is([theme-in-app], :not([lwtheme])) {
+    --color-accent-primary: light-dark(#0061e0, #00ddff) !important;
+    --color-accent-primary-hover: light-dark(#0250bb, #80ebff) !important;
+    --color-accent-primary-active: light-dark(#053e94, #aaf2ff) !important;
+    --color-accent-primary-selected: light-dark(#053e94, #aaf2ff) !important;
+
+    --toolbarbutton-icon-fill-attention: var(--color-accent-primary) !important;
+    --button-text-color-primary: light-dark(#fbfbfe, #2b2a33) !important;
+}
+
+/* 3. Classic neutral toolbar colours */
+:root:is([theme-in-app], :not([lwtheme])) {
+    --text-color: light-dark(#15141a, #fbfbfe) !important;
+    --toolbox-text-color: light-dark(#15141a, #fbfbfe) !important;
+
+    --toolbox-background-color: light-dark(#f0f0f4, #1c1b22) !important;
+    --toolbox-background-color-inactive: light-dark(#f0f0f4, #1c1b22) !important;
+    --toolbar-background-color: light-dark(#f9f9fb, #2b2a33) !important;
+
+    --toolbar-field-background-color: light-dark(#f0f0f4, #1c1b22) !important;
+    --toolbar-field-background-color-focus: light-dark(#ffffff, #42414d) !important;
+
+    --toolbar-field-text-color: light-dark(#15141a, #fbfbfe) !important;
+    --toolbar-field-text-color-focus: light-dark(#15141a, #fbfbfe) !important;
+
+    --toolbar-field-border-color: transparent !important;
+    --toolbar-field-border-color-focus: var(--focus-outline-color) !important;
+
+    --toolbarbutton-icon-fill: light-dark(#5b5b66, #fbfbfe) !important;
+
+    --toolbarbutton-background-color-hover:
+        color-mix(in srgb, currentColor 17%, transparent) !important;
+
+    --toolbarbutton-background-color-active:
+        color-mix(in srgb, currentColor 30%, transparent) !important;
+
+    --button-text-color: light-dark(#15141a, #fbfbfe) !important;
+    --button-border-color: transparent !important;
+
+    --button-background-color:
+        color-mix(in srgb, currentColor 7%, transparent) !important;
+
+    --button-background-color-hover:
+        color-mix(in srgb, currentColor 14%, transparent) !important;
+
+    --button-background-color-active:
+        color-mix(in srgb, currentColor 21%, transparent) !important;
+
+    --button-background-color-ghost: transparent !important;
+
+    --button-background-color-ghost-hover:
+        color-mix(in srgb, currentColor 14%, transparent) !important;
+
+    --button-background-color-ghost-active:
+        color-mix(in srgb, currentColor 21%, transparent) !important;
+}
+
+/* 4. Remove Nova gradient */
+:root:is([theme-in-app], :not([lwtheme])) {
+    --toolbox-background-gradient: none !important;
+    --toolbox-background-gradient-leading: transparent !important;
+    --toolbox-background-gradient-trailing: transparent !important;
+}
+
+/* 5. Restore classic corner radii */
+:root {
+    --border-radius-xsmall: 2px !important;
+    --border-radius-small: 4px !important;
+    --border-radius-medium: 4px !important;
+    --border-radius-large: 8px !important;
+    --border-radius-xlarge: 8px !important;
+
+    --tab-border-radius: 4px !important;
+    --toolbarbutton-border-radius: 4px !important;
+    --urlbar-icon-border-radius: 4px !important;
+    --arrowpanel-border-radius: 8px !important;
+
+    --chrome-window-gap: 0px !important;
+    --chrome-block-radius: 0px !important;
+}
+
+
+/* ==================================================
+   Classic Firefox - underline active tab only
+   ================================================== */
+
+
+/* Classic Firefox - underline only */
+
+/* Remove all active tab box styling */
+.tabbrowser-tab[selected],
+.tabbrowser-tab[visuallyselected="true"] {
+    outline: none !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.tabbrowser-tab[selected] .tab-stack,
+.tabbrowser-tab[selected] .tab-content,
+.tabbrowser-tab[selected] .tab-background,
+.tabbrowser-tab[visuallyselected="true"] .tab-background {
+    outline: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    border-radius: 0 !important;
+}
+
+/* Remove focus indicators */
+.tabbrowser-tab:focus > .tab-stack,
+.tabbrowser-tab:focus-visible > .tab-stack,
+.tabbrowser-tab[selected] .tab-content {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* Remove existing pseudo-element styling */
+.tabbrowser-tab[selected] .tab-background::before {
+    display: none !important;
+}
+
+/* Keep only a thin underline */
+.tabbrowser-tab[selected] .tab-background::after {
+    content: "" !important;
+    display: block !important;
+    position: absolute !important;
+    left: 8px !important;
+    right: 8px !important;
+    bottom: 0 !important;
+    height: 2px !important;
+    background: #0090ed !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
